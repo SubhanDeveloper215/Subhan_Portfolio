@@ -3,6 +3,9 @@ export const profile = {
   name: "Mohd Subhan",
   role: "Full-stack developer",
   email: "mohdsubhan215@gmail.com",
+  // Access key from https://web3forms.com, which sends contact form messages to the email it was made for.
+  // It is meant to be public, so it is fine to commit.
+  formKey: "6e8bbadb-1244-4aff-bcee-d0c70d0ab4e2",
   github: "https://github.com/SubhanDeveloper215",
   linkedin: "https://www.linkedin.com/in/mohd-subhan-616b4522a/",
   resume: "/Mohd_Subhan_Resume.pdf",

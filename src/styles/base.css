@@ -8,6 +8,7 @@
   --soft: #a3b5c4;
   --accent: #54f0b5;
   --accent-ink: #54f0b5;
+  --error: #ffb0a3;
   --on-accent: #04170f;
   --violet: #a996ff;
   --blue: #62c8ff;
@@ -30,6 +31,7 @@
   --soft: #456070;
   --accent: #2fdba0;
   --accent-ink: #08694a;
+  --error: #a32a17;
   --violet: #6a4fe0;
   --blue: #0b72ad;
   --glass: rgb(255 255 255 / 0.78);

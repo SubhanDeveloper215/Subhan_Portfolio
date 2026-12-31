@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import ContactForm from "../components/ContactForm.jsx";
 import Icon from "../components/Icon.jsx";
 import { profile } from "../data/profile.js";
 
@@ -24,9 +25,10 @@ export default function Contact() {
     <section className="section contact" id="contact">
       <h2 data-reveal>Where to next?</h2>
       <p data-reveal>If you have a role or an idea in mind, write to me. I would love to hear about it.</p>
+      <ContactForm />
       <div className="contact__email" data-reveal>
         <a href={`mailto:${profile.email}`}>{profile.email}</a>
-        <button type="button" className="button" onClick={copyEmail}>
+        <button type="button" className="button button--glass" onClick={copyEmail}>
           <Icon name={status === "Copied" ? "check" : "copy"} size={18} />
           {status === "Copied" ? "Copied" : "Copy"}
           <span className="sr-only"> email</span>
