@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Mohd Subhan, full-stack developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Mohd Subhan, a full-stack developer who builds web apps with React, Node.js, MongoDB and AI models."
+    />
+    <meta name="theme-color" content="#07101c" />
+    <script>
+      (() => {
+        let saved;
+        try {
+          saved = localStorage.getItem("theme");
+        } catch {}
+        const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        if (!dark) document.querySelector('meta[name="theme-color"]').content = "#e9f1f4";
+      })();
+    </script>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
